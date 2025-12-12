@@ -1,0 +1,17 @@
+/* global css */
+*{
+    font-size: 30px
+}
+h3{
+    color:beige;
+}
+h4{
+    color:chocolate;
+}
+#myid{
+    color:black;
+}
+/* group selector */
+h5,p{
+    color:blanchedalmond;
+}
